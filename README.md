@@ -2,7 +2,7 @@
 
  
 
-:computer: Front-End Developer!
+:computer: Software Engineer!
 
 :house_with_garden: Brazil - Fortaleza-CE.
 
